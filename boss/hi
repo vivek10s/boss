@@ -1,0 +1,1270 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Rohit Pawar</title>
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+    <meta name="theme-color" content="#ea6105" />
+    <meta name="msapplication-navbutton-color" content="#ea6105" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="#ea6105" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link type="text/css" rel="stylesheet" href="https://rohitpawar.org/assets/css/bootstrap.min.css">
+    <link type="text/css" rel="stylesheet" href="https://rohitpawar.org/assets/css/reset.css">
+    <link type="text/css" rel="stylesheet" href="https://rohitpawar.org/assets/css/plugins.css">
+    <link type="text/css" rel="stylesheet" href="https://rohitpawar.org/assets/css/style.css">
+    <link rel="icon" href="https://rohitpawar.org/assets/img/header-logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/lightgallery@2.0.0-beta.3/css/lightgallery.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/lightgallery@2.0.0-beta.3/css/lg-zoom.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/justifiedGallery@3.8.1/dist/css/justifiedGallery.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/lightgallery@2.0.0-beta.3/css/lg-thumbnail.css" rel="stylesheet">
+    <link href="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/assets/owl.theme.default.min.css" rel="stylesheet">
+    <link href="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://rohitpawar.org/assets/css/custom.css?v=2.5">
+    <link rel="stylesheet" type="text/css" href="https://rohitpawar.org/assets/css/media_screen.css?v=2.4">
+</head>
+
+<body>
+    <!--loader-->
+    <div class="loader-wrap">
+        <div class="loader-inner">
+            <div class="loader-inner-cirle"></div>
+        </div>
+    </div>
+    <!--loader end-->
+    <div id="main">
+        <div id="wrapper">
+            <div class="content">
+
+                    <!-- Start: Menu Bar -->
+    <section class="top-menu">
+        <div class="row mobile">
+            <div class="col-md-12 no-gutters">
+                <nav class="navbar navbar-expand-lg navbar-light d-flex justify-content-between">
+                    <a class="navbar-brand" href="https://rohitpawar.org/"><img src="https://rohitpawar.org/assets/img/header-logo.png"></a>
+                    <div class="d-flex align-items-center">
+                        <a class="pr-live mr-3">
+                            <img class="blink-image" style="cursor:not-allowed;" src="https://rohitpawar.org/assets/img/live-btn.png">
+                        </a>
+                        <!-- <a class="pr-live mr-3" data-toggle="modal" data-target="#liveVideo">
+                            <img class="blink-image" src="https://rohitpawar.org/assets/img/live-btn.png">
+                        </a> -->
+                        <!-- <div class="lang-wrap mr-3">
+                          <div class="show-lang">
+                              <span>
+                                  <i class="fa fa-globe"></i>
+                                  <strong>
+                                      हिन्दी                                  </strong>
+                              </span>
+                          </div>
+                          <ul class="lang-tooltip no-list-style">
+                                                            <li><a style="text-decoration:none" href="https://rohitpawar.org/" class="">English</a></li>
+                              <li><a style="text-decoration:none" href="https://rohitpawar.org/hi" class="">हिन्दी</a></li>
+                          </ul>
+                      </div> -->
+                        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#top-menu" aria-controls="top-menu" aria-expanded="false" aria-label="Top Menu">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                    <div id="top-menu" class="collapse navbar-collapse">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="https://rohitpawar.org/">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://rohitpawar.org/#news">News & Media</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Blogs</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://rohitpawar.org/#gallery">Gallery</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="https://rohitpawar.org/focusarea">Focus Areas</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="https://rohitpawar.org/initiatives">Initiatives</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-toggle="modal" data-target="#assembly">In Assembly</a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <div class="custom-padding desktop">
+            <div class="row d-flex align-items-center">
+                <div class="col-12 p-0 p-md-auto">
+                    <nav class="navbar navbar-expand-lg navbar-light">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="https://rohitpawar.org/">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://rohitpawar.org/#news">News & Media</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Blogs</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://rohitpawar.org/#gallery">Gallery</a>
+                            </li>
+                            <a class="menu-img" href="https://rohitpawar.org/"><img src="https://rohitpawar.org/assets/img/header-logo.png"></a>
+                            <li class="nav-item">
+                                <a class="nav-link " href="https://rohitpawar.org/focusarea">Focus Areas</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="https://rohitpawar.org/initiatives">Initiatives</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-toggle="modal" data-target="#assembly">In Assembly</a>
+                            </li>
+                            <li class="nav-item">
+                                <div class="nav-link">
+                                    <a class="pr-live">
+                                        <img class="blink-image" style="cursor:not-allowed;" src="https://rohitpawar.org/assets/img/live-btn.png">
+                                    </a>
+                                    <!-- <a class="pr-live" data-toggle="modal" data-target="#liveVideo">
+                                        <img class="blink-image" src="https://rohitpawar.org/assets/img/live-btn.png">
+                                    </a> -->
+                                    <!-- <div class="lang-wrap">
+                                      <div class="show-lang">
+                                          <span>
+                                              <i class="fa fa-globe"></i>
+                                              <strong>
+                                                  हिन्दी                                              </strong>
+                                          </span>
+                                      </div>
+                                      <ul class="lang-tooltip no-list-style">
+                                                                                    <li><a style="text-decoration:none" href="https://rohitpawar.org/" class="">English</a></li>
+                                          <li><a style="text-decoration:none" href="https://rohitpawar.org/hi" class="">हिन्दी</a></li>
+                                      </ul>
+                                  </div> -->
+                                </div>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End: Menu Bar -->
+                <!-- Start: Header Section -->
+                <section class="p-0">
+                    <div id="slide-top" class="carousel slide desktop" data-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img class="slide-img w-100" src="https://rohitpawar.org/assets/img/banner-desktop-1.jpg">
+                                <div class="carousel-caption">
+                                    <h3>A YOUNG LEADER IN POLITICS<br />TO SERVE PEOPLE</h3>
+                                    <!-- <p>Sed ut perspiciatis unde omnis iste<br />natus error sit voluptatem</p>
+                                    <a class="btn head-read-btn" href="#">Read More</a> -->
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img class="slide-img w-100" src="https://rohitpawar.org/assets/img/banner-desktop-2.jpg">
+                                <div class="carousel-caption">
+                                    <h3>KARJAT JAMKHED MLA WITH<br />A GLORIOUS TENURE</h3>
+                                    <!-- <p>Sed ut perspiciatis unde omnis iste<br />natus error sit voluptatem</p>
+                                    <a class="btn head-read-btn" href="#">Read More</a> -->
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img class="slide-img w-100" src="https://rohitpawar.org/assets/img/banner-desktop-3.jpg">
+                                <div class="carousel-caption">
+                                    <h3>A LEADER COMMITTED TO<br />A BETTER MAHARASHTRA</h3>
+                                    <!-- <p>Sed ut perspiciatis unde omnis iste<br />natus error sit voluptatem</p>
+                                    <a class="btn head-read-btn" href="#">Read More</a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <ol class="carousel-indicators">
+                            <li data-target="#slide-top" data-slide-to="0" class="active"></li>
+                            <li data-target="#slide-top" data-slide-to="1"></li>
+                            <li data-target="#slide-top" data-slide-to="2"></li>
+                        </ol>
+                        <!-- <a class="carousel-control-prev" href="#slide-top" data-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </a>
+                        <a class="carousel-control-next" href="#slide-top" data-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </a> -->
+                    </div>
+                    <div id="slide-top-mobile" class="carousel slide mobile" data-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img class="slide-img w-100" src="https://rohitpawar.org/assets/img/banner-mobile-1.jpg">
+                                <div class="carousel-caption">
+                                    <h3>A YOUNG LEADER<br />IN POLITICS<br />TO SERVE PEOPLE</h3>
+                                    <!-- <p>Sed ut perspiciatis unde omnis iste<br />natus error sit voluptatem</p>
+                                    <a class="btn head-read-btn" href="#">Read More</a> -->
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img class="slide-img w-100" src="https://rohitpawar.org/assets/img/banner-mobile-2.jpg">
+                                <div class="carousel-caption">
+                                    <h3>KARJAT JAMKHED MLA<br />WITH A GLORIOUS<br />TENURE</h3>
+                                    <!-- <p>Sed ut perspiciatis unde omnis iste<br />natus error sit voluptatem</p>
+                                    <a class="btn head-read-btn" href="#">Read More</a> -->
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img class="slide-img w-100" src="https://rohitpawar.org/assets/img/banner-mobile-3.jpg">
+                                <div class="carousel-caption">
+                                    <h3>A LEADER COMMITTED<br />TO A BETTER<br />MAHARASHTRA</h3>
+                                    <!-- <p>Sed ut perspiciatis unde omnis iste<br />natus error sit voluptatem</p>
+                                    <a class="btn head-read-btn" href="#">Read More</a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <ol class="carousel-indicators">
+                            <li data-target="#slide-top-mobile" data-slide-to="0" class="active"></li>
+                            <li data-target="#slide-top-mobile" data-slide-to="1"></li>
+                            <li data-target="#slide-top-mobile" data-slide-to="2"></li>
+                        </ol>
+                        <!-- <a class="carousel-control-prev" href="#slide-top" data-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </a>
+                        <a class="carousel-control-next" href="#slide-top" data-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </a> -->
+                    </div>
+                </section>
+                <section class="p-0 desktop">
+                    <img class="w-100 slider-bottom" src="https://rohitpawar.org/assets/img/slider-bottom.png">
+                </section>
+                <!-- End: Header Section -->
+
+                <!-- Start: About Section -->
+                <section class="py-0">
+                    <div class="custom-padding">
+                        <div class="row d-flex justify-content-center align-items-center">
+                            <div class="col-md-6 mt-4 mt-md-0 text-md-left">
+                                <img class="down-arrow" src="https://rohitpawar.org/assets/img/down.png" />
+                                <h6>About the Personality</h6>
+                                <h1 class="heading-title mb-0">Rohit Pawar</h1>
+                                <h6>MLA (Member of Legislative Assembly, Karjat – Jamkhed)</h6>
+                                <p class="mt-4 about-text">Rohit Rajendra Pawar is hailed as the young face of Maharashtra Politics. He envisions building a better Maharashtra where everyone has a fair chance to succeed. As the CEO of Baramati Agro Pvt Ltd, he has made a remarkable contribution to the Agriculture Industry. He has successfully held the position as the Youngest President of ISMA in 2018-2019. He started his political career as the Pune Zilla Parishad Member from Shrisufal in Baramati Taluka in 2017. He is carrying forward his family legacy set by his grandfather- Padmashree Shri. Appasaheb Pawar, NCP chief Shri. Sharad Pawar and parents Rajendra Pawar and Sunandatai Pawar ensuring enhanced growth and sustainable development in the socio-political spectrum.</p>
+                                <a class="btn custom-btn" href="https://rohitpawar.org/aboutus">Read More</a>
+                            </div>
+                            <div class="col-md-6 mt-5 mt-md-0">
+                                <a href="javascript:void(0);" class="d-block" data-toggle="modal" data-target="#aboutVideo">
+                                    <img class="w-100" id="playAboutVideo" src="https://rohitpawar.org/assets/img/about-video.png">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- End: About Section -->
+
+                <!-- Start: Focus Area Section -->
+                <section class="p-0">
+                    <img class="w-100" src="https://rohitpawar.org/assets/img/focus-area-top.png">
+                </section>
+                <section class="p-0 area-section">
+                    <div class="row">
+                        <div class="col-12 text-center">
+                            <img class="global-down-arrow" src="https://rohitpawar.org/assets/img/down.png" />
+                            <h6>Let’s Work Together</h6>
+                            <h1 class="heading-title mb-0">Focus Areas</h1>
+                        </div>
+                    </div>
+                    <div class="row d-flex justify-content-center align-items-center">
+                        <div class="col-md-11 col-sm-11 mt-0 mt-md-4 px-0">
+                            <ul role="tablist" class="py-3 py-md-0 px-4 nav nav-tabs nav-pills with-arrow lined flex-row flex-nowrap scrolling-wrapper justify-content-between">
+                                <li class="nav-item flex-sm-fill">
+                                    <a data-toggle="tab" class="nav-link active" href="#youth" role="tab" aria-controls="youth" aria-selected="true">
+                                        <img class="img-fluid d-block mx-auto" src="https://rohitpawar.org/assets/img/icon/youth.svg" />Youth
+                                    </a>
+                                </li>
+                                <li class="nav-item flex-sm-fill">
+                                    <a data-toggle="tab" class="nav-link" href="#women" role="tab" aria-controls="women" aria-selected="true">
+                                        <img class="img-fluid d-block mx-auto" src="https://rohitpawar.org/assets/img/icon/women.svg" />Women
+                                    </a>
+                                </li>
+                                <li class="nav-item flex-sm-fill">
+                                    <a data-toggle="tab" class="nav-link" href="#farmers" role="tab" aria-controls="farmers" aria-selected="true">
+                                        <img class="img-fluid d-block mx-auto" src="https://rohitpawar.org/assets/img/icon/farmers.svg" />Farmer
+                                    </a>
+                                </li>
+                                <li class="nav-item flex-sm-fill">
+                                    <a data-toggle="tab" class="nav-link" href="#education" role="tab" aria-controls="education" aria-selected="true">
+                                        <img class="img-fluid d-block mx-auto" src="https://rohitpawar.org/assets/img/icon/education.svg" />Education
+                                    </a>
+                                </li>
+                                <li class="nav-item flex-sm-fill">
+                                    <a data-toggle="tab" class="nav-link" href="#health" role="tab" aria-controls="health" aria-selected="true">
+                                        <img class="img-fluid d-block mx-auto" src="https://rohitpawar.org/assets/img/icon/health.svg" />Healthcare
+                                    </a>
+                                </li>
+                                <li class="nav-item flex-sm-fill">
+                                    <a data-toggle="tab" class="nav-link" href="#govt" role="tab" aria-controls="govt" aria-selected="true">
+                                        <img class="img-fluid d-block mx-auto" src="https://rohitpawar.org/assets/img/icon/government.svg" />Good Governance
+                                    </a>
+                                </li>
+                                <li class="nav-item flex-sm-fill">
+                                    <a data-toggle="tab" class="nav-link" href="#economy" role="tab" aria-controls="economy" aria-selected="true">
+                                        <img class="img-fluid d-block mx-auto" src="https://rohitpawar.org/assets/img/icon/economy.svg" />Economy
+                                    </a>
+                                </li>
+                                <li class="nav-item flex-sm-fill">
+                                    <a data-toggle="tab" class="nav-link" href="#water" role="tab" aria-controls="water" aria-selected="true">
+                                        <img class="img-fluid d-block mx-auto" src="https://rohitpawar.org/assets/img/icon/water.svg" />Water
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="custom-padding">
+                        <div class="row d-flex justify-content-center align-items-center">
+                            <div class="col-md-11 col-sm-11 mb-5">
+                                <div class="tab-content mt-3 mt-md-5">
+                                    <div id="education" role="tabpanel" aria-labelledby="home-tab" class="tab-pane fade">
+                                        <div class="row d-flex align-items-center mb-0 mb-md-4">
+                                            <div class="col-md-6 mb-4 mb-md-0">
+                                                <img class="w-100" src="https://rohitpawar.org/assets/img/focus-area/focus-section-education.png" />
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p class="about-text">Rohit Pawar believes that the purpose of education is not only to make a person literate but also to make him/her Self-Reliant and Self-Sufficient. He aims to transcend Caste, Religion, and language through education and bring everyone together on humanitarian grounds. His Motto towards Education is; Equal opportunities and Highest Quality Education for all. Rohit Pawar always emphasizes that Modernization should be done in educational institutions in every corner of Maharashtra, whether it is government or private.</p>
+                                                <a class="btn custom-btn" href="https://rohitpawar.org/focusarea">Read More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="economy" role="tabpanel" aria-labelledby="home-tab" class="tab-pane fade">
+                                        <div class="row d-flex align-items-center mb-0 mb-md-4">
+                                            <div class="col-md-6 mb-4 mb-md-0">
+                                                <img class="w-100" src="https://rohitpawar.org/assets/img/focus-area/focus-section-economy.png" />
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p class="about-text">Rohit Pawar is insistent on building a Modern Industrialized Maharashtra. He is putting efforts to establish Maharashtra as a Global Industrial State. He is focused on empowering micro, small and medium enterprises (MSMEs). According to him, if the state’s industrial economy is to gain momentum, the government must empower MSMEs. Only then can millions of young people get jobs, and we can rebuild Maharashtra as an industrial state. His dream is to establish Maharashtra as the priority state to set up industries and start ups nationally and globally.</p>
+                                                <a class="btn custom-btn" href="https://rohitpawar.org/focusarea">Read More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="farmers" role="tabpanel" aria-labelledby="home-tab" class="tab-pane fade">
+                                        <div class="row d-flex align-items-center mb-0 mb-md-4">
+                                            <div class="col-md-6 mb-4 mb-md-0">
+                                                <img class="w-100" src="https://rohitpawar.org/assets/img/focus-area/focus-section-farmers.png" />
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p class="about-text">Rohit Pawar strives to elevate farmers' living standards with the help of the latest technologies, innovations, and modern machinery in the field of Agriculture. He believes in working towards providing quality seeds, fertilizers, and basic implements and conducting new research in agriculture universities to reach farmers' fields and make their life prosperous. To uplift Farming, he worked on the Mechanisation of Agriculture, Improvising Drip Irrigation, and Vaccination camps for Animals to tackle Lumpy Skin disease.</p>
+                                                <a class="btn custom-btn" href="https://rohitpawar.org/focusarea">Read More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="youth" role="tabpanel" aria-labelledby="home-tab" class="tab-pane fade show active">
+                                        <div class="row d-flex align-items-center mb-0 mb-md-4">
+                                            <div class="col-md-6 mb-4 mb-md-0">
+                                                <img class="w-100" src="https://rohitpawar.org/assets/img/focus-area/focus-section-youth.png" />
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p class="about-text">Rohit Pawar aims to unite the Youth from all sections of society, make them ready for employment and impart them with necessary skills training. He is always committed to providing space for setting up industries, providing loans through various Central and State Governments schemes, and connecting the youth with successful entrepreneurs and experts in the business who can guide them effectively. Through Srujan Foundation Rohit Pawar has provided a platform for Youth that creates opportunities for them across the State and the country, it aims to recognize and value potential youth.</p>
+                                                <a class="btn custom-btn" href="https://rohitpawar.org/focusarea">Read More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="govt" role="tabpanel" aria-labelledby="home-tab" class="tab-pane fade">
+                                        <div class="row d-flex align-items-center mb-0 mb-md-4">
+                                            <div class="col-md-6 mb-4 mb-md-0">
+                                                <img class="w-100" src="https://rohitpawar.org/assets/img/focus-area/focus-section-good-governance.png" />
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p class="about-text">Rohit Pawar’s idea for Good Governance involves Modern Technology and Modern Infrastructure which can bring administrative functions in urban and rural areas more transparent, fast, and accurate. He strongly believes in the concept of governing rather than the Idea of Ruling. For him, prompt delivery of the Central and State Governments Schemes is essential and it should reach the last person in society</p>
+                                                <a class="btn custom-btn" href="https://rohitpawar.org/focusarea">Read More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="health" role="tabpanel" aria-labelledby="home-tab" class="tab-pane fade">
+                                        <div class="row d-flex align-items-center mb-0 mb-md-4">
+                                            <div class="col-md-6 mb-4 mb-md-0">
+                                                <img class="w-100" src="https://rohitpawar.org/assets/img/focus-area/focus-section-Health.png" />
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p class="about-text">Rohit Pawar stressed 'Free Healthcare with Better Amenities' as his priority; During the sudden outbreak of COVID 19, where the whole world was put behind doors; Rohit showed his comprehensive approach by helping people as he preferred to walk around Karjat-Jamkhed. From starting Jumbo Covid Centers to Providing Healthcare Camps to 17009 pilgrims going to Pandharpur for Ashadhi Ekadashi he always stepped in front. His efforts made COVID-19 deaths in Karjat Jamkhed Constituency the lowest in the Ahmednagar district.</p>
+                                                <a class="btn custom-btn" href="https://rohitpawar.org/focusarea">Read More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="women" role="tabpanel" aria-labelledby="home-tab" class="tab-pane fade">
+                                        <div class="row d-flex align-items-center mb-0 mb-md-4">
+                                            <div class="col-md-6 mb-4 mb-md-0">
+                                                <img class="w-100" src="https://rohitpawar.org/assets/img/focus-area/focus-section-women.png" />
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p class="about-text">Rohit Pawar is devoted to empowering women. He aims to develop an environment where women can live with dignity and contribute as equal partners in development, where they are free from violence and discrimination. He is concerned about women's safety. Considering the rise in criminal cases against women, Rohit Pawar started the ‘Bharosa Cell’ which strives for Women’s Justice. He also focused on strengthening women's SHGs and Upskilling women by Providing Skill Development Programmes and Infrastructure so that women can become financially Independent.</p>
+                                                <a class="btn custom-btn" href="https://rohitpawar.org/focusarea">Read More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="water" role="tabpanel" aria-labelledby="home-tab" class="tab-pane fade">
+                                        <div class="row d-flex align-items-center mb-0 mb-md-4">
+                                            <div class="col-md-6 mb-4 mb-md-0">
+                                                <img class="w-100" src="https://rohitpawar.org/assets/img/focus-area/focus-section-water.png" />
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p class="about-text">Rohit Pawar believes, a drought-free and prosperous Maharashtra can only be created by fostering social unity and providing scale to proven solutions and technologies, ensuring water conservation, planned management, and sustainable use of every drop of water. He aims to overcome the water stress situation and support welfare work for the farmer’s fraternity for which an ambitious sustainable watershed development program ‘Parivartan Parva’ launched by him to make Karjat and Jamkhed talukas water self-reliant.</p>
+                                                <a class="btn custom-btn" href="https://rohitpawar.org/focusarea">Read More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- End: Focus Area Section -->
+
+                <!-- Start: Form Section -->
+                <section class="p-0 mobile" style="background: transparent;margin-top: -6%;">
+                    <img class="w-100" src="https://rohitpawar.org/assets/img/form-top.png">
+                </section>
+                <section class="discuss p-0">
+                    <div class="custom-padding pt-0 pt-md-5">
+                        <div class="row pt-0 pt-md-5 d-flex justify-content-between">
+                            <div class="col-md-5 px-0 px-md-4 mt-0 mt-md-5 tab-img d-flex align-items-end">
+                                <div class="discuss-left">
+                                    <!-- <h6>Discuss your Grivances</h6> -->
+                                    <h2>Let’s Connect</h2>
+                                    <h6>Write a message (grievance or suggestion) to share it with MLA Rohit Pawar.</h6>
+                                    <form class="contact-form" id="contact-form" name="contact-form" method="POST" autocomplete="off">
+                                        <div class="form-group">
+                                            <label class="label-control" for="full_name">Full Name <span class="asterisk">*</span></label>
+                                            <input type="text" id="full_name" name="full_name" class="form-control" required placeholder="Enter Your Full Name">
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="label-control">Mobile Number <span class="asterisk">*</span></label>
+                                            <input type="tel" name="mobile_no" class="integer form-control" placeholder="Enter Your Mobile Number" maxlength="10" minlength="10">
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="label-control">Email ID <small>(Optional)</small></label>
+                                            <input type="email" name="email_id" class="form-control" placeholder="Enter Your Email ID">
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="label-control">Your Message <span class="asterisk">*</span></label>
+                                            <textarea rows="2" class="form-control" name="message" placeholder="Your Message"></textarea>
+                                        </div>
+                                        <div class="form-group text-center">
+                                            <button id="register" type="button" class="btn custom-btn mt-2">Submit</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mt-5 mt-md-0 mb-5 px-5 px-md-3 d-flex align-items-center">
+                                <div class="row">
+                                    <div class="col-md-12 dial">
+                                        <div class="d-flex align-items-end">
+                                            <img src="https://rohitpawar.org/assets/img/call-icon.png" /><span>Call on</span>
+                                        </div>
+                                        <a href="tel:+9196966330330">
+                                            <h1 class="mt-3 mb-0">+91 96963 30330</h1>
+                                        </a>
+                                        <h3>to directly connect with the<br />office of <span>MLA Rohit Pawar</span></h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- End: Form Section -->
+
+                <!-- End: Gallery Section -->
+                <section id="gallery" class="p-0 gallery-top">
+                    <img class="w-100" src="https://rohitpawar.org/assets/img/focus-area-top.png">
+                </section>
+                <section class="gallery pt-0 pb-0 pb-md-5">
+                    <div class="custom-padding">
+                        <div class="row">
+                            <div class="col-12 text-center">
+                                <img class="global-down-arrow" src="https://rohitpawar.org/assets/img/down.png" />
+                                <h6>Best moments with public</h6>
+                                <h1 class="heading-title mb-0">Photos & Videos Gallery</h1>
+                            </div>
+                        </div>
+                        <div class="row d-flex justify-contents-center align-items-center mb-5">
+                            <div class="col-md-12">
+                                <div class="gallery-container my-4" id="animated-thumbnails-gallery">
+                                                                            <a data-lg-size="1600-1067" class="gallery-item" data-src="https://rohitpawar.org/assets/gallery/images/1.png">
+                                            <img class="img-responsive" src="https://rohitpawar.org/assets/gallery/images/1.png" />
+                                        </a>
+                                                                            <a data-lg-size="1600-1067" class="gallery-item" data-src="https://rohitpawar.org/assets/gallery/images/2.png">
+                                            <img class="img-responsive" src="https://rohitpawar.org/assets/gallery/images/2.png" />
+                                        </a>
+                                                                            <a data-lg-size="1600-1067" class="gallery-item" data-src="https://rohitpawar.org/assets/gallery/images/3.png">
+                                            <img class="img-responsive" src="https://rohitpawar.org/assets/gallery/images/3.png" />
+                                        </a>
+                                                                            <a data-lg-size="1600-1067" class="gallery-item" data-src="https://rohitpawar.org/assets/gallery/images/4.png">
+                                            <img class="img-responsive" src="https://rohitpawar.org/assets/gallery/images/4.png" />
+                                        </a>
+                                                                            <a data-lg-size="1600-1067" class="gallery-item" data-src="https://rohitpawar.org/assets/gallery/images/5.png">
+                                            <img class="img-responsive" src="https://rohitpawar.org/assets/gallery/images/5.png" />
+                                        </a>
+                                                                            <a data-lg-size="1600-1067" class="gallery-item" data-src="https://rohitpawar.org/assets/gallery/images/6.png">
+                                            <img class="img-responsive" src="https://rohitpawar.org/assets/gallery/images/6.png" />
+                                        </a>
+                                                                            <a data-lg-size="1600-1067" class="gallery-item" data-src="https://rohitpawar.org/assets/gallery/images/7.png">
+                                            <img class="img-responsive" src="https://rohitpawar.org/assets/gallery/images/7.png" />
+                                        </a>
+                                                                    </div>
+                            </div>
+                            <div class="col-md-12 text-center">
+                                <a id="load-more" class="btn custom-btn" href="javascript:void(0)">Load More</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- End: Gallery Section -->
+
+                <!-- Start: Feeds Section -->
+                <section class="p-0 social-media-top">
+                    <img class="w-100" src="https://rohitpawar.org/assets/img/feed-top.png">
+                </section>
+                <section class="social-media">
+                    <div class="custom-padding pb-1 mb-0 mb-md-4">
+                        <div class="row mobile">
+                            <div class="col-12 text-center">
+                                <img class="global-down-arrow" src="https://rohitpawar.org/assets/img/down.png" />
+                                <h6>Get Social Media updates</h6>
+                                <h1 class="heading-title mb-0 text-center">Social Media Live<br />Updates</h1>
+                            </div>
+                        </div>
+                        <div class="row mb-0 mb-md-5">
+                            <div class="col-md-4 mt-4 mt-md-0">
+                                <div class="feeds-block">
+                                    <a class="twitter-timeline" data-height="500" href="https://twitter.com/RRPspeaks">Tweets from RRPspeaks</a>
+                                    <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mt-4 mt-md-0">
+                                <div class="feeds-block d-flex flex-column align-items-center justify-content-center">
+                                    <div id="fb-root" class="mx-auto">
+                                        <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FRRPspeaks%2F&tabs=timeline&width=360&height=500&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" height="500" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true" allow="encrypted-media"></iframe>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 desktop">
+                                <div class="row">
+                                    <div class="col-12 text-right">
+                                        <img class="global-down-arrow" src="https://rohitpawar.org/assets/img/down.png" />
+                                        <h6>Get Social Media updates</h6>
+                                        <h1 class="heading-title mb-0">Social Media Live<br />Updates</h1>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <img class="w-100 desktop" src="https://rohitpawar.org/assets/img/feed-bottom.png" style="margin-top:-250px">
+                </section>
+                <!-- End: Feeds Section -->
+
+                <!-- Start: News Section -->
+                <section id="news" class="news-media pb-0 pt-4">
+                    <div class="custom-padding">
+                        <div class="row mt-4 mt-md-5">
+                            <div class="col-12 text-center">
+                                <img class="global-down-arrow" src="https://rohitpawar.org/assets/img/down-white.png" />
+                                <h6 class="text-white">Resources & Latest News</h6>
+                                <h1 class="heading-title mb-0">News & Media</h1>
+                            </div>
+                        </div>
+                        <div class="row d-flex pt-4 justify-content-between">
+                            <div class="col-md-4 d-flex align-items-end desktop">
+                                <img src="https://rohitpawar.org/assets/img/old-man.png" class="img-fluid" />
+                            </div>
+                            <div class="col-md-8 mb-0 mb-md-5 d-flex align-items-center">
+                                <div class="owl-carousel owl-theme mb-5 news">
+                                    <div class="item">
+                                        <div class="row mb-2">
+                                            <div class="col-md-4">
+                                                <div class="post-img">
+                                                    <img src="https://rohitpawar.org/assets/gallery/news/1.jpg" />
+                                                </div>
+                                            </div>
+                                            <div class="col-md-8">
+                                                <div class="post-review">
+                                                    <h6 class="d-flex justify-content-start text-white"><span><b>Source: </b>Lokmat</span><span>&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;</span><span>January 14, 2020</span></h6>
+                                                    <hr />
+                                                    <h3 class="post-title"><a href="https://www.lokmat.com/mumbai/best-wishes-rohit-pawar-arvind-kejriwals-school-project/" target="_blank"> Arwind Kejriwal wishes best to Rohit Pawar on sschool project</a></h3>
+                                                    <p class="post-description">This is the spirit of Maharashtra. We are open to adopting the best practices from across the country to improve quality and standard of education of our children…<a class="text-nowrap" href="https://www.lokmat.com/mumbai/best-wishes-rohit-pawar-arvind-kejriwals-school-project/" target="_blank">Read More</a>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-4">
+                                                <div class="post-img">
+                                                    <img src="https://rohitpawar.org/assets/gallery/news/2.jpg" />
+                                                </div>
+                                            </div>
+                                            <div class="col-md-8">
+                                                <div class="post-review">
+                                                    <h6 class="d-flex justify-content-start text-white"><span><b>Source: </b>Sakal</span><span>&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;</span><span>October 03, 2022</span></h6>
+                                                    <hr />
+                                                    <h3 class="post-title"><a href="https://www.esakal.com/ahmednagar/good-news-jamkhedkars-srpf-sanctioned-kusadgaon-312979" target="_blank">Rohit Pawar brings SRPF centre in Kusadgaon (Karjat-Jamkhed)</a></h3>
+                                                    <p class="post-description">The Home Department has approved the establishment of State Reserve Police Force Group No. 19 training center at Kusadgaon in Karjat-Jamkhed constituency…<a class="text-nowrap" href="https://www.esakal.com/ahmednagar/good-news-jamkhedkars-srpf-sanctioned-kusadgaon-312979" target="_blank">Read More</a></p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item">
+                                        <div class="row mb-2">
+                                            <div class="col-md-4">
+                                                <div class="post-img">
+                                                    <img src="https://rohitpawar.org/assets/gallery/news/3.webp" />
+                                                </div>
+                                            </div>
+                                            <div class="col-md-8">
+                                                <div class="post-review">
+                                                    <h6 class="d-flex justify-content-start text-white"><span><b>Source: </b>Sarkarnama</span><span>&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;</span><span>September 12, 2022</span></h6>
+                                                    <hr />
+                                                    <h3 class="post-title"><a href="https://www.sarkarnama.in/maharashtra/paschim-maharashtra/most-mnrega-works-through-rohit-pawar-aa84" target="_blank">Most MNREEGA work done by Rohit Pawar in Karjat Jamkhed</a></h3>
+                                                    <p class="post-description">Jamkhed and Karjat talukas are the first and second respectively in providing employment under the Mahatma Gandhi National Rural Employment Guarantee Scheme…<a class="text-nowrap" href="https://www.sarkarnama.in/maharashtra/paschim-maharashtra/most-mnrega-works-through-rohit-pawar-aa84" target="_blank">Read More</a>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-4">
+                                                <div class="post-img">
+                                                    <img src="https://rohitpawar.org/assets/gallery/news/4.jpg" />
+                                                </div>
+                                            </div>
+                                            <div class="col-md-8">
+                                                <div class="post-review">
+                                                    <h6 class="d-flex justify-content-start text-white"><span><b>Source: </b>Loksatta</span><span>&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;</span><span>October 15, 2021</span></h6>
+                                                    <hr />
+                                                    <h3 class="post-title"><a href="https://www.loksatta.com/uncategorized/inauguration-of-the-tallest-saffron-swarajya-flag-by-rohit-pawar-srk-94-2632643/" target="_blank">Inauguration of the Indias tallest saffron Swarajya Dhwaj by Rohit Pawar at Kharda fort</a></h3>
+                                                    <p class="post-description">The installation of the record height saffron Swarajya flag realized from the unique concept of NCP MLA Rohit Pawar is taking place today on the occasion of Vijayadashami…<a class="text-nowrap" href="https://www.loksatta.com/uncategorized/inauguration-of-the-tallest-saffron-swarajya-flag-by-rohit-pawar-srk-94-2632643/" target="_blank">Read More</a>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item">
+                                        <div class="row mb-2">
+                                            <div class="col-md-4">
+                                                <div class="post-img">
+                                                    <img src="https://rohitpawar.org/assets/gallery/news/5.jpg" />
+                                                </div>
+                                            </div>
+                                            <div class="col-md-8">
+                                                <div class="post-review">
+                                                    <h6 class="d-flex justify-content-start text-white"><span><b>Source: </b>DNA India</span><span>&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;</span><span>October 24, 2019</span></h6>
+                                                    <hr />
+                                                    <h3 class="post-title"><a href="https://www.dnaindia.com/india/report-maharashtra-verdict-2019-sharad-pawar-s-grandnephew-rohit-pawar-wins-by-43000-votes-2797912" target="_blank">Sharad Pawars grandnephew Rohit Pawar wins by 43000 votes</a></h3>
+                                                    <p class="post-description">NCP chief Sharad Pawar's grandnephew Rohit Pawar on Thursday emerged victorious in his first electoral state election as the Nationalist Congress Party posted better than expected results in the 2019 Maharashtra assembly elections…<a class="text-nowrap" href="https://www.dnaindia.com/india/report-maharashtra-verdict-2019-sharad-pawar-s-grandnephew-rohit-pawar-wins-by-43000-votes-2797912" target="_blank">Read More</a>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-4">
+                                                <div class="post-img">
+                                                    <img src="https://rohitpawar.org/assets/gallery/news/6.webp" />
+                                                </div>
+                                            </div>
+                                            <div class="col-md-8">
+                                                <div class="post-review">
+                                                    <h6 class="d-flex justify-content-start text-white"><span><b>Source: </b>Sakal</span><span>&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;</span><span>October 03, 2022</span></h6>
+                                                    <hr />
+                                                    <h3 class="post-title"><a href="https://www.esakal.com/pune/west-indian-sugar-mills-association-thombre-as-president-and-rohit-pawar-as-vice-president-ass97" target="_blank">Rohit Pawar becomes vice president of west indian sugar mills association</a></h3>
+                                                    <p class="post-description">B. B. Thombre was appointed President of West Indian Sugar Mills Association (VISMA) 'Natural Sugar', while 'Baramati Agro' Chief Executive Officer and MLA Rohit Pawar was elected as Vice President…<a class="text-nowrap" href="https://www.esakal.com/pune/west-indian-sugar-mills-association-thombre-as-president-and-rohit-pawar-as-vice-president-ass97" target="_blank">Read More</a>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item">
+                                        <div class="row mb-2">
+                                            <div class="col-md-4">
+                                                <div class="post-img">
+                                                    <img src="https://rohitpawar.org/assets/gallery/news/7.jpg" />
+                                                </div>
+                                            </div>
+                                            <div class="col-md-8">
+                                                <div class="post-review">
+                                                    <h6 class="d-flex justify-content-start text-white"><span><b>Source: </b>Lokmat</span><span>&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;</span><span>January 19, 2022</span></h6>
+                                                    <hr />
+                                                    <h3 class="post-title"><a href="https://www.lokmat.com/pune/victory-in-karjat-nagar-panchayat-by-understanding-peoples-issues-said-mla-rohit-pawar-a737/" target="_blank">Rohit Pawar said victory in Karjat Jammkhed was by understanding peoples issues</a></h3>
+                                                    <p class="post-description">NCP and Congress had massive victory in Karjat Nagarpanchayat elction 2022…<a class="text-nowrap" href="https://www.lokmat.com/pune/victory-in-karjat-nagar-panchayat-by-understanding-peoples-issues-said-mla-rohit-pawar-a737/" target="_blank">Read More</a>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-4">
+                                                <div class="post-img">
+                                                    <img src="https://rohitpawar.org/assets/gallery/news/8.jpeg" />
+                                                </div>
+                                            </div>
+                                            <div class="col-md-8">
+                                                <div class="post-review">
+                                                    <h6 class="d-flex justify-content-start text-white"><span><b>Source: </b>Lokmat</span><span>&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;</span><span>August 03, 2020</span></h6>
+                                                    <hr />
+                                                    <h3 class="post-title"><a href="https://www.lokmat.com/pune/ncp-rohit-pawar-special-raksha-bandhan-celebration-nurse-a597/" target="_blank">Rohit Pawar celebrates Raksha Bandhan with Covid warrrior nurses</a></h3>
+                                                    <p class="post-description">NCP MLA Rohit Pawars unique Raksha Bandhan celebration by honouring Covid Warrior Naurses at Sasoon and Naidu hospital in pune…<a class="text-nowrap" href="https://www.lokmat.com/pune/ncp-rohit-pawar-special-raksha-bandhan-celebration-nurse-a597/" target="_blank">Read More</a>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item">
+                                        <div class="row mb-2">
+                                            <div class="col-md-4">
+                                                <div class="post-img">
+                                                    <img src="https://rohitpawar.org/assets/gallery/news/9.jpeg" />
+                                                </div>
+                                            </div>
+                                            <div class="col-md-8">
+                                                <div class="post-review">
+                                                    <h6 class="d-flex justify-content-start text-white"><span><b>Source: </b>Loksatta</span><span>&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;</span><span>May 14, 2021</span></h6>
+                                                    <hr />
+                                                    <h3 class="post-title"><a href="https://www.loksatta.com/mumbai/ncp-mla-rohit-pawar-exclusive-interview-on-losatta-youtube-pmw-88-2471419/" target="_blank">Rohit Pawars exclusive interview with Loksatta</a></h3>
+                                                    <p class="post-description">Rohit Pawar talks about his constituency, Ajitdada and various other political topics…<a class="text-nowrap" href="https://www.loksatta.com/mumbai/ncp-mla-rohit-pawar-exclusive-interview-on-losatta-youtube-pmw-88-2471419/" target="_blank">Read More</a>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-4">
+                                                <div class="post-img">
+                                                    <img src="https://rohitpawar.org/assets/gallery/news/10.webp" />
+                                                </div>
+                                            </div>
+                                            <div class="col-md-8">
+                                                <div class="post-review">
+                                                    <h6 class="d-flex justify-content-start text-white"><span><b>Source: </b>Sarkarnama</span><span>&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;</span><span>May 07, 2022</span></h6>
+                                                    <hr />
+                                                    <h3 class="post-title"><a href="https://www.sarkarnama.in/desh/mla-rohit-pawars-visit-to-ayodhya-aa84" target="_blank">Rohit Pawar visits Ayodhya</a></h3>
+                                                    <p class="post-description">Rohit Pawar with family visited several pilgrims from all religions including Ayodhya…<a class="text-nowrap" href="https://www.sarkarnama.in/desh/mla-rohit-pawars-visit-to-ayodhya-aa84" target="_blank">Read More</a>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item">
+                                        <div class="row mb-2">
+                                            <div class="col-md-4">
+                                                <div class="post-img">
+                                                    <img src="https://rohitpawar.org/assets/gallery/news/11.jpg" />
+                                                </div>
+                                            </div>
+                                            <div class="col-md-8">
+                                                <div class="post-review">
+                                                    <h6 class="d-flex justify-content-start text-white"><span><b>Source: </b>Lokmat</span><span>&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;</span><span>July 21, 2022</span></h6>
+                                                    <hr />
+                                                    <h3 class="post-title"><a href="https://www.lokmat.com/gadchiroli/mla-rohit-pawar-in-gadchiroli-to-help-flood-victims-distribution-of-essential-commodities-a736/" target="_blank">Rohit Pawar helps flood victims in Gadchiroli</a></h3>
+                                                    <p class="post-description">Rohit Pawar visits Gadchiroli flood victims, distributed essential commodities…<a class="text-nowrap" href="https://www.lokmat.com/gadchiroli/mla-rohit-pawar-in-gadchiroli-to-help-flood-victims-distribution-of-essential-commodities-a736/" target="_blank">Read More</a>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- End: News Section -->
+
+                <!-- Start: Contact us Section -->
+<section class="p-0 footer-top">
+    <img class="w-100" src="https://rohitpawar.org/assets/img/footer-top.png">
+</section>
+<section class="footer-section py-3">
+    <div class="custom-padding">
+        <div class="row d-flex justify-content-center align-items-center">
+            <div class="col-md-7 text-center text-md-left">
+                <div class="widget-left">
+                    <!-- <img src="https://rohitpawar.org/assets/img/footer-logo.svg" class="img-fluid" /> -->
+                    <p class="mt-2 mb-2">SRUJAN HOUSE, C-18/A, Vastunagar Society, <br>Bibwewadi-Kondhwa Road, Bibwewadi, PO: Market Yard, <br>District: Pune, Maharashtra – 411037</p>
+                    <a class="dial" href="tel:+9196963333">+91 969 633 0330</a>
+                    <p><a class="email mt-2" href="mailto:rrp@rohitpawar.org">rrp@rohitpawar.org</a></p>
+                </div>
+            </div>
+            <div class="col-md-5 text-center text-md-left widget-right">
+                <h5>FOLLOW MLA ROHIT PAWAR FOR LIVE UPDATES</h5>
+                <!-- <a class="btn custom-btn" href="#">Read More</a> -->
+                <ul class="no-list-style mt-3 social-link">
+                    <li>
+                        <a href="https://www.instagram.com/rohit_rajendra_pawar_/" target="_blank"><img src="https://rohitpawar.org/assets/img/icon/insta.svg"></a>
+                        <a href="https://www.facebook.com/RRPspeaks" target="_blank"><img src="https://rohitpawar.org/assets/img/icon/fb.svg"></a>
+                        <a href="https://twitter.com/RRPSpeaks" target="_blank"><img src="https://rohitpawar.org/assets/img/icon/twitter.svg"></a>
+                        <a href="https://www.linkedin.com/in/rrpspeaks/" target="_blank"><img src="https://rohitpawar.org/assets/img/icon/linkedin.svg"></a>
+                    </li>
+                </ul>
+                <p class="mb-0 text-white">© 2022. All rights reserved</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End: Contact us Section -->            </div>
+        </div>
+    </div>
+
+    <!--Start:: About Video Player -->
+    <div class="modal fade" id="aboutVideo">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                </div>
+                <div class="modal-body mx-auto w-100">
+                    <div class="embed-responsive embed-responsive-16by9">
+                        <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/YtJjw8sp2TA" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--End:: About Video Player -->
+
+    <script src="https://rohitpawar.org/assets/js/jquery.min.js" type="text/javascript"></script>
+    <script src="https://rohitpawar.org/assets/js/plugins.js"></script>
+    <script src="https://rohitpawar.org/assets/js/scripts.js"></script>
+    <script src="https://rohitpawar.org/assets/js/popper.min.js"></script>
+    <script src="https://rohitpawar.org/assets/js/bootstrap.min.js"></script>
+    <script src="https://rohitpawar.org/assets/js/jquery.validate.min.js"></script>
+    <script src="https://rohitpawar.org/assets/js/sweetalert.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lightgallery@2.0.0-beta.3/lightgallery.umd.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lightgallery@2.0.0-beta.3/plugins/zoom/lg-zoom.umd.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/justifiedGallery@3.8.1/dist/js/jquery.justifiedGallery.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lightgallery@2.0.0-beta.3/plugins/thumbnail/lg-thumbnail.umd.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.js"></script>
+    <script>
+        $(document).ready(function() {
+            onlyNumber();
+            $('.carousel').on('touchstart', function(event) {
+                const xClick = event.originalEvent.touches[0].pageX;
+                $(this).one('touchmove', function(event) {
+                    const xMove = event.originalEvent.touches[0].pageX;
+                    const sensitivityInPx = 5;
+
+                    if (Math.floor(xClick - xMove) > sensitivityInPx) {
+                        $(this).carousel('next');
+                    } else if (Math.floor(xClick - xMove) < -sensitivityInPx) {
+                        $(this).carousel('prev');
+                    }
+                });
+                $(this).on('touchend', function() {
+                    $(this).off('touchmove');
+                });
+            });
+
+            $('.owl-carousel').owlCarousel({
+                loop: true,
+                margin: 10,
+                nav: true,
+                autoplay: false,
+                items: 1,
+                navText: ['<span class="owl-left"></span>', '<span class="owl-right"></span>'],
+            })
+
+            jQuery("#animated-thumbnails-gallery")
+                .justifiedGallery({
+                    captions: false,
+                    lastRow: "hide",
+                    rowHeight: 160,
+                    margins: 5
+                })
+                .on("jg.complete", function() {
+                    window.lightGallery(
+                        document.getElementById("animated-thumbnails-gallery"), {
+                            autoplayFirstVideo: false,
+                            pager: false,
+                            galleryId: "nature",
+                            plugins: [lgZoom, lgThumbnail],
+                            mobileSettings: {
+                                controls: true,
+                                showCloseIcon: true,
+                                download: true,
+                                rotate: true
+                            }
+                        }
+                    );
+                });
+
+
+            var $regValidator = $("form[name='contact-form']").validate({
+                ignore: ":hidden",
+                rules: {
+                    full_name: {
+                        required: !0,
+                    },
+                    mobile_no: {
+                        required: !0,
+                    },
+                    message: {
+                        required: !0,
+                    },
+                },
+                messages: {
+                    full_name: {
+                        required: 'Please enter your full name',
+                    },
+                    mobile_no: {
+                        required: 'Please enter mobile number',
+                        maxlength: 'Please enter valid mobile number',
+                        minlength: 'Please enter valid mobile number',
+                    },
+                    email_id: {
+                        email: 'Please enter valid email ID',
+                    },
+                    message: {
+                        required: 'Please enter your message'
+                    }
+                },
+                errorPlacement: function(error, element) {
+                    if (element.is(":radio")) {
+                        error.appendTo(element.parents(".form-group"));
+                    } else if (element.is(":checkbox")) {
+                        error.appendTo(element.parents(".form-group"));
+                    } else if (
+                        element.attr("name") == "regMonth" ||
+                        element.attr("name") == "regDay" ||
+                        element.attr("name") == "regYear"
+                    ) {
+                        error.appendTo(element.parents(".form-group"));
+                    } else if (element.attr("name") == "dob") {
+                        error.appendTo(element.parents(".form-group"));
+                    } else {
+                        // This is the default behavior
+                        error.appendTo(element.parents(".form-group"));
+                        // error.insertAfter(element);
+                    }
+                },
+            });
+
+            $("#register").click(function(event) {
+                event.preventDefault();
+                var $valid = $("form[name='contact-form']").valid();
+                if (!$valid) {
+                    $regValidator.focusInvalid();
+                    return false;
+                } else {
+                    ajaxindicatorstart("Please Wait..");
+                    var form = $("form[name='contact-form']")[0];
+                    var formData = new FormData(form);
+                    $.ajax({
+                        url: "https://rohitpawar.org/welcome/registration",
+                        type: "post",
+                        data: formData,
+                        contentType: false,
+                        cache: false,
+                        processData: false,
+                        success: function(res) {
+                            ajaxindicatorstop();
+                            data = JSON.parse(res);
+                            if (data.status == "OK") {
+                                $('#contact-form')[0].reset();
+                                swal("Done", "Thank you for connecting with the office of MLA Rohit Pawar. Our team will get back to you very soon!", "success");
+                            } else {
+                                swal("Error", data.message, "error");
+                            }
+                        },
+                        error: function() {
+                            ajaxindicatorstop();
+                        },
+                    });
+                }
+            })
+        });
+
+        var current = 8;
+        var max = 19;
+        $('#load-more').click(function() {
+            var html = "";
+            for (var i = current; i <= max; i++) {
+                html += '<a data-lg-size="1600-1067" class="gallery-item" data-src="https://rohitpawar.org/assets/gallery/images/' + i + '.png">';
+                html += '<img class="img-responsive" src="https://rohitpawar.org/assets/gallery/images/' + i + '.png" />';
+                html += '</a>';
+            }
+            $('#animated-thumbnails-gallery').append(html);
+            $(this).remove();
+            loadGallery();
+        });
+
+        $('#playAboutVideo').click(function() {
+            $('#aboutVideo iframe').attr('src', 'https://www.youtube.com/embed/YtJjw8sp2TA');
+        });
+        $('#aboutVideo').on('hide.bs.modal', function(e) {
+            $('#aboutVideo iframe').attr('src', '');
+        });
+
+        function onlyNumber() {
+            $(".integer").on("input", function(event) {
+                this.value = this.value.replace(/[^0-9]/g, "");
+            });
+        }
+
+        function loadGallery() {
+            jQuery("#animated-thumbnails-gallery")
+                .justifiedGallery({
+                    captions: false,
+                    lastRow: "hide",
+                    rowHeight: 160,
+                    margins: 5
+                });
+        }
+
+        //loader
+        function ajaxindicatorstart(text) {
+            $("#resultLoading").remove();
+            if (jQuery(".content").find("#resultLoading").attr("id") != "resultLoading") {
+                jQuery(".content").append(
+                    '<div id="resultLoading" style="display:none"><div><img src="https://rohitpawar.org/assets/img/ajax-modal-loading.gif"><div>' +
+                    text +
+                    '</div></div><div class="bg"></div></div>'
+                );
+            }
+
+            jQuery("#resultLoading").css({
+                width: "100%",
+                height: "100%",
+                position: "fixed",
+                "z-index": "10000000",
+                top: "0",
+                left: "0",
+                right: "0",
+                bottom: "0",
+                margin: "auto",
+            });
+
+            jQuery("#resultLoading .bg").css({
+                background: "#000000",
+                opacity: "0.7",
+                width: "100%",
+                height: "100%",
+                position: "absolute",
+                top: "0",
+            });
+
+            jQuery("#resultLoading>div:first").css({
+                width: "250px",
+                height: "75px",
+                "text-align": "center",
+                position: "fixed",
+                top: "0",
+                left: "0",
+                right: "0",
+                bottom: "0",
+                margin: "auto",
+                "font-size": "16px",
+                "z-index": "10",
+                color: "#ffffff",
+            });
+
+            jQuery("#resultLoading .bg").height("100%");
+            jQuery("#resultLoading").fadeIn("slow");
+            jQuery(".container-contact100").css("cursor", "wait");
+        }
+
+        function ajaxindicatorstop() {
+            jQuery("#resultLoading .bg").height("100%");
+            jQuery("#resultLoading").fadeOut("slow");
+            jQuery(".container-contact100").css("cursor", "default");
+        }
+        //end loader
+    </script><script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.js"></script>
+<script>
+    $('.pr-live').click(function() {
+        $('#liveVideo iframe').attr('src', 'https://www.youtube.com/embed/YtJjw8sp2TA');
+    });
+    $('#liveVideo').on('hide.bs.modal', function(e) {
+        $('#liveVideo iframe').attr('src', '');
+    });
+
+    $(document).ready(function() {
+        $('.image-gallery').owlCarousel({
+            items: 1,
+            loop: true,
+            autoplay: true,
+            autoplayTimeout: 10000,
+            margin: 10,
+            nav: true,
+            dots: false,
+            navText: ['<span class="owl-left"></span>', '<span class="owl-right"></span>'],
+            responsive: {
+                0: {
+                    items: 1,
+                    nav: true
+                },
+                600: {
+                    items: 1,
+                },
+                1000: {
+                    items: 1,
+                }
+            }
+        })
+    });
+</script>
+<!--Start:: Live Video Player -->
+<div class="modal fade" id="liveVideo">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+            </div>
+            <div class="modal-body mx-auto w-100">
+                <div class="embed-responsive embed-responsive-16by9">
+                    <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/YtJjw8sp2TA" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--End:: Live Video Player -->
+<!--Start:: Assembly Popup -->
+<div class="modal fade" id="assembly">
+    <div class="modal-dialog modal-md modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header pt-2 pb-1">
+                <h3 class="m-0 text-uppercase" style="font-family:'Teko'">In Assembly</h3>
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+            </div>
+            <div class="modal-body mx-auto w-100">
+                <div class="row d-flex justify-content-center align-items-center mb-3">
+                    <div class="col-md-12 assembly">
+                        <ul role="tablist" class="d-flex justify-content-center nav nav-tabs">
+                            <li class="nav-item">
+                                <a data-toggle="tab" class="nav-link active" href="#dec2021" role="tab" aria-controls="dec2021">
+                                    Dec 2021
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a data-toggle="tab" class="nav-link" href="#march2022" role="tab" aria-controls="march2022">
+                                    March 2022
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a data-toggle="tab" class="nav-link" href="#aug2022" role="tab" aria-controls="aug2022">
+                                    Aug 2022
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="row d-flex justify-content-center align-items-center">
+                    <div class="col-md-11">
+                        <div class="tab-content">
+                            <div id="dec2021" role="tabpanel" class="tab-pane fade show active">
+                                <div class="owl-carousel carousel-main gallery-slider image-gallery">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/1.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/2.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/3.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/4.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/5.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/6.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/7.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/8.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/9.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/10.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/11.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/12.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/13.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/14.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/15.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/16.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/17.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/18.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/19.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/20.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/21.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/22.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/23.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/24.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/25.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/26.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/27.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/28.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/29.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/30.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/31.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/32.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/33.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/34.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/35.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Dec_2021/36.jpg">
+                                                                    </div>
+                            </div>
+                            <div id="march2022" role="tabpanel" class="tab-pane fade">
+                                <div class="owl-carousel carousel-main gallery-slider image-gallery">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/1.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/2.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/3.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/4.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/5.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/6.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/7.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/8.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/9.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/10.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/11.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/12.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/13.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/14.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/15.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/16.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/17.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/18.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/19.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/20.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/21.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/22.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/23.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/24.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/25.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/26.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/27.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/28.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/29.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/30.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/31.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/32.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/33.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/March_2022/34.jpg">
+                                                                    </div>
+                            </div>
+                            <div id="aug2022" role="tabpanel" class="tab-pane fade">
+                                <div class="owl-carousel carousel-main gallery-slider image-gallery">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/1.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/2.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/3.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/4.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/5.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/6.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/7.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/8.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/9.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/10.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/11.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/12.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/13.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/14.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/15.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/16.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/17.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/18.jpg">
+                                                                            <img class="aticle-box w-100" src="https://rohitpawar.org/assets/gallery/assembly/Aug_2022/19.jpg">
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--End:: Assembly Popup -->
+</body>
+
+</html>

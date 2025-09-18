@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>चंदन बसवराज पाटील (नागराळकर) — अधिकृत</title>
+
+  <style>
+    /* ---------- Base ---------- */
+    :root{
+      --green:#138808;
+      --accent:#ff9933;
+      --muted:#666;
+      --card-bg: #fff;
+      --glass: rgba(255,255,255,0.75);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Poppins", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+      color:#222;
+      background: #f4f6f8;
+      -webkit-font-smoothing:antialiased;
+    }
+    a{color:var(--green); text-decoration:none}
+    h1,h2,h3{margin:0}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+
+    /* ---------- Navbar ---------- */
+    .navbar{
+      position:fixed;left:50%;transform:translateX(-50%);
+      top:18px;background:#fff;border-radius:999px;
+      padding:8px 18px;box-shadow:0 8px 30px rgba(10,10,10,0.12);
+      display:flex;gap:12px;align-items:center;z-index:1000;
+    }
+    .nav-links{display:flex;gap:12px;align-items:center}
+    .nav-links a{padding:8px 12px;border-radius:8px;font-weight:600;color:#333}
+    .nav-links a:hover{background:linear-gradient(90deg, rgba(19,136,8,0.08), rgba(255,153,51,0.06));color:var(--green)}
+    .nav-avatar{width:56px;height:56px;border-radius:50%;overflow:hidden;border:3px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,0.12)}
+    .nav-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+
+    /* ---------- Hero ---------- */
+    .hero{
+      height:78vh;min-height:420px;
+      background: linear-gradient(135deg,#ff9933 0%, #ffffff 45%, #138808 100%);
+      background-size:600% 600%;animation:gradMove 12s ease infinite;
+      display:flex;align-items:center;justify-content:center;position:relative;color:#fff;text-align:center;
+      padding-top:36px;
+    }
+    @keyframes gradMove{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+    .hero .content{max-width:820px;padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));border-radius:18px;backdrop-filter: blur(2px)}
+    .hero h1{font-size:2.6rem;line-height:1.05;margin-bottom:12px;text-shadow:0 6px 18px rgba(0,0,0,0.35)}
+    .hero p{color:rgba(255,255,255,0.95);margin:0 0 12px;font-weight:600}
+    .hero .cta{display:inline-block;margin-top:12px;padding:10px 18px;border-radius:999px;background:#fff;color:var(--green);font-weight:700}
+
+    /* circle row */
+    .circle-row{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);display:flex;gap:18px}
+    .circle-row img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,0.25);transition:transform .25s}
+    .circle-row img:hover{transform:scale(1.08)}
+
+    /* ---------- Sections ---------- */
+    main{margin-top:18px}
+    section{max-width:1100px;margin:48px auto;padding:28px;background:transparent}
+    .card{background:var(--card-bg);border-radius:14px;padding:18px;box-shadow:0 8px 30px rgba(10,10,10,0.06)}
+
+    /* ---------- About (अल्प परिचय) ---------- */
+    #about .grid{display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:start}
+    #about h2{color:var(--green);margin-bottom:12px}
+    .bio p{line-height:1.7;color:var(--muted)}
+    .bio p strong{color:#222}
+
+    /* side profile */
+    .profile-box{padding:12px;border-radius:12px;background:linear-gradient(180deg, rgba(19,136,8,0.06), rgba(255,153,51,0.03));text-align:center}
+    .profile-box img{width:160px;height:160px;border-radius:50%;object-fit:cover;border:6px solid #fff;margin-bottom:12px}
+    .profile-box h3{margin:6px 0 0}
+    .profile-box small{display:block;color:var(--muted);margin-top:6px}
+
+    /* ---------- Gallery (slideshow) ---------- */
+    .slideshow{position:relative;overflow:hidden;border-radius:14px}
+    .slides{display:flex;transition:transform .6s ease}
+    .slide{min-width:100%;height:380px;object-fit:cover;display:flex;align-items:center;justify-content:center}
+    .slide img{width:100%;height:100%;object-fit:cover;display:block}
+    .slide-overlay{position:absolute;left:18px;bottom:18px;background:rgba(0,0,0,0.45);color:#fff;padding:8px 12px;border-radius:8px}
+    .slide-controls{position:absolute;left:12px;right:12px;top:50%;transform:translateY(-50%);display:flex;justify-content:space-between;padding:0 6px}
+    .control{background:rgba(255,255,255,0.85);border-radius:999px;padding:8px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,0.12)}
+    .dots{display:flex;gap:8px;justify-content:center;margin-top:12px}
+    .dot{width:10px;height:10px;border-radius:50%;background:#ddd;cursor:pointer}
+    .dot.active{background:var(--green)}
+
+    /* ---------- Focus Areas ---------- */
+    .focus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .focus-item{padding:18px;border-radius:12px;background:linear-gradient(180deg,#fff,#fcfcfc);box-shadow:0 8px 24px rgba(10,10,10,0.06);min-height:140px}
+    .focus-item h4{margin:6px 0 6px;color:var(--green)}
+    .focus-item p{color:var(--muted);line-height:1.6}
+
+    /* ---------- Initiatives / Achievements ---------- */
+    .list{display:flex;flex-direction:column;gap:10px}
+    .list .row{padding:12px;border-radius:10px;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,0.04);display:flex;gap:12px;align-items:flex-start}
+
+    /* ---------- Volunteer + Contact ---------- */
+    .forms{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    form{display:flex;flex-direction:column;gap:10px}
+    label{font-size:0.9rem;color:#333}
+    input,textarea,select{
+      padding:10px;border-radius:8px;border:1px solid #e6e6e6;font-size:0.95rem;resize:vertical;
+      background:#fff;outline:none
+    }
+    textarea{min-height:120px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:999px;border:0;background:var(--green);color:#fff;font-weight:700;cursor:pointer}
+    .btn.secondary{background:var(--accent);}
+
+    /* ---------- Contact details & map ---------- */
+    .contact-details{display:flex;flex-direction:column;gap:8px}
+    .contact-details .item{display:flex;gap:10px;align-items:center;color:var(--muted)}
+
+    /* ---------- Footer ---------- */
+    footer{background:#111;color:#fff;padding:28px 12px;text-align:center;margin-top:36px}
+    .socials{display:flex;gap:10px;justify-content:center;margin-top:12px}
+
+    /* ---------- Responsive ---------- */
+    @media (max-width:980px){
+      #about .grid{grid-template-columns:1fr}
+      .forms{grid-template-columns:1fr}
+      .circle-row{display:none}
+      .hero h1{font-size:2rem}
+      .navbar{left:16px;transform:none;right:16px}
+    }
+    @media (max-width:600px){
+      .hero{height:62vh}
+      .slide{height:240px}
+      .nav-avatar{display:none}
+      .nav-links a{font-size:0.9rem;padding:6px 8px}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar container" role="navigation" aria-label="Main Navigation">
+    <div class="nav-links" style="margin-right:10px">
+      <a href="#home">Home</a>
+      <a href="#about">परिचय</a>
+      <a href="#focus">फोकस</a>
+      <a href="#initiatives">उपक्रम</a>
+      <a href="#gallery">गॅलरी</a>
+      <a href="#contact">संपर्क</a>
+    </div>
+    <div class="nav-avatar" aria-hidden="true">
+      <img src="img/WhatsApp Image 2025-09-04 at 07.47.46_1a530860.jpg" alt="चंदन बसवराज पाटील">
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="container">
+      <div class="content">
+        <h1>चंदन बसवराज पाटील (नागराळकर)</h1>
+        <p>एक युवा नेते — जनसेवा, समुदाय विकास आणि क्रीडा क्षेत्राचा समर्थक</p>
+        <a class="cta" href="#contact">संपर्क करा</a>
+      </div>
+    </div>
+
+    <div class="circle-row" aria-hidden="true">
+      <img src="img/WhatsApp Image 2025-09-04 at 07.47.48_94ddf887.jpg" alt="">
+      <img src="img/WhatsApp Image 2025-09-04 at 07.47.47_eef806a2.jpg" alt="">
+      <img src="img/WhatsApp Image 2025-09-04 at 07.47.49_7eba3c1a.jpg" alt="">
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ABOUT -->
+    <section id="about" class="container">
+      <div class="card" role="region" aria-labelledby="about-title">
+        <h2 id="about-title">अल्प परिचय</h2>
+        <div class="grid" style="margin-top:14px">
+          <div class="bio">
+            <p><strong>नाव:</strong> चंदन बसवराज पाटील (नागराळकर)</p>
+            <p><strong>पत्ता:</strong> मु. सिध्देश्वर निवास, गणेश नगर, उदगीर, जि. लातूर.<br>
+              <strong>मो.:</strong> 9923077771</p>
+
+            <p><strong>शिक्षण:</strong> पदव्युत्तर पदवी (हॉस्पीटॅलीटी मॅनेजमेंट, लंडन 2008-10)</p>
+
+            <p><strong>उपाध्यक्ष:</strong> कर्मवीर भाऊराव पाटील शिक्षण संस्था, उदगीर.</p>
+
+            <p><strong>अध्यक्ष:</strong><br>
+              1) लातूर जिल्हा किक-बॉल असोसिएशन<br>
+              2) लातूर जिल्हा इनडोअर क्रिकेट असोसिएशन
+            </p>
+
+            <p><strong>इतर:</strong><br>
+              पुणे विद्यापीठातर्फे अमेरिका (Exchange of Hospitality Culture — North Carolina State) — 2007
+            </p>
+
+            <p><strong>आयोजन:</strong><br>
+              1) अखिल भारतीय फुटबॉल चॅम्पियनशीप, जि.प. मैदान, उदगीर (मे 2015)<br>
+              2) राज्यस्तरीय राऊंडर व सिलंबम तसेच किक-बॉल स्पर्धा, श्री छत्रपती शाहू महाराज सैनिकी विद्यालयाचे मैदान, उदगीर (2014-15)
+            </p>
+
+            <p><strong>सहभाग:</strong><br>
+              विविध सामाजिक व राजकीय आंदोलनांमध्ये सक्रिय सहभाग (जेलभरो आंदोलन, विद्यार्थी आंदोलने, पाणीपुरवठा मोफत उपक्रम इत्यादी).
+            </p>
+
+            <p><strong>इतर उपक्रमात योगदान:</strong><br>
+              हातपंप दुरुस्ती, विहिरीचे गाळ उपसा, T20 क्रिकेट स्पर्धा आयोजन, स्थानिक पाणी समस्या सोडवणे इत्यादी.
+            </p>
+          </div>
+
+          <aside class="profile-box" aria-label="प्रोफाइल">
+            <img src="img/WhatsApp Image 2025-09-04 at 07.47.44_80652a15.jpg" alt="चंदन बसवराज पाटील">
+            <h3>चंदन बसवराज पाटील</h3>
+            <small>युवा नेता · समुदायसेवा · क्रीडा कार्यकर्ता</small>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOCUS AREAS -->
+    <section id="focus" class="container">
+      <div class="card">
+        <h2>Focus Areas / लक्ष केंद्रित क्षेत्र</h2>
+        <p style="color:var(--muted);margin-top:8px">समाजसेवा, पाणी व्यवस्थापन, शिक्षण, क्रीडा आणि युवक कार्य हे मुख्य विषय आहेत.</p>
+
+        <div class="focus-grid" style="margin-top:16px">
+          <div class="focus-item">
+            <h4>पाणी व स्वच्छता</h4>
+            <p>विहिरींची दुरवस्था दूर करणे, पाणी पुरवठा व पायाभूत सुविधांचा विकास.</p>
+          </div>
+          <div class="focus-item">
+            <h4>शिक्षण</h4>
+            <p>शिक्षण संस्थांचे समर्थन, विद्यार्थी संवाद व कौशल्य विकास कार्यक्रम.</p>
+          </div>
+          <div class="focus-item">
+            <h4>क्रीडा व युवक</h4>
+            <p>क्रीडा स्पर्धा, प्रशिक्षण व युवा रोजगारासाठी संधी उपलब्ध करणे.</p>
+          </div>
+          <div class="focus-item">
+            <h4>आरोग्य व सुविधा</h4>
+            <p>मोबाइल क्लिनिक्स, आरोग्य शिबिरे व प्राथमिक आरोग्य सुविधा सुधारणे.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INITIATIVES -->
+    <section id="initiatives" class="container">
+      <div class="card">
+        <h2>Initiatives / उपक्रम</h2>
+        <div class="list" style="margin-top:12px">
+          <div class="row">
+            <div style="width:6px;height:40px;background:var(--green);border-radius:6px"></div>
+            <div>
+              <strong>अखिल भारतीय फुटबॉल चॅम्पियनशीप (मे 2015)</strong>
+              <div style="color:var(--muted);font-size:0.95rem">स्थानिक पातळीवर आयोजन व सहभागी व्यवस्थापन.</div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div style="width:6px;height:40px;background:var(--accent);border-radius:6px"></div>
+            <div>
+              <strong>हातपंप दुरुस्ती व पाणी मोहिम</strong>
+              <div style="color:var(--muted);font-size:0.95rem">नगरपालिकेशी समन्वय करून तातडीचे समाधान.</div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div style="width:6px;height:40px;background:#6a5acd;border-radius:6px"></div>
+            <div>
+              <strong>T20 लेदर-बॉल क्रिकेट स्पर्धा</strong>
+              <div style="color:var(--muted);font-size:0.95rem">स्थानिक युवकांना स्पर्धात्मक प्लॅटफॉर्म उपलब्ध करून देणे.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY (Slideshow) -->
+    <section id="gallery" class="container">
+      <div class="card">
+        <h2>Gallery</h2>
+        <p style="color:var(--muted);margin-top:8px">इव्हेंट्स आणि कार्यक्रमांचे फोटो.</p>
+
+        <div class="slideshow" id="slideshow" style="margin-top:14px">
+          <div class="slides" id="slides">
+            <div class="slide"><img src="img/WhatsApp Image 2025-09-04 at 07.47.38_909aa98f.jpg" alt="Gallery 1"></div>
+            <div class="slide"><img src="img/WhatsApp Image 2025-09-04 at 07.47.44_7f0925c6.jpg" alt="Gallery 2"></div>
+            <div class="slide"><img src="images/gallery3.jpg" alt="Gallery 3"></div>
+            <div class="slide"><img src="images/gallery4.jpg" alt="Gallery 4"></div>
+          </div>
+
+          <div class="slide-controls" aria-hidden="true">
+            <div class="control" id="prevBtn" title="Previous">&#10094;</div>
+            <div class="control" id="nextBtn" title="Next">&#10095;</div>
+          </div>
+
+          <div style="text-align:center">
+            <div class="dots" id="dots">
+              <!-- dots populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT + VOLUNTEER -->
+    <section id="contact" class="container">
+      <div class="card">
+        <h2>Contact / संपर्क</h2>
+        <p style="color:var(--muted);margin-top:8px">संदेश पाठवा किंवा व्हॉलंटिअर करा.</p>
+
+        <div class="forms" style="margin-top:14px">
+          <!-- Volunteer Form -->
+          <div>
+            <h3>Join as Volunteer</h3>
+            <form id="volunteerForm">
+              <label for="vname">नाव</label>
+              <input id="vname" name="name" required placeholder="तुमचं पूर्ण नाव">
+              <label for="vphone">फोन</label>
+              <input id="vphone" name="phone" required placeholder="मोबाईल नंबर">
+              <label for="vemail">ईमेल (ऐच्छिक)</label>
+              <input id="vemail" name="email" placeholder="email@example.com" type="email">
+              <label for="vmsg">थोडक्यात का सहभागी व्हायचे?</label>
+              <textarea id="vmsg" name="message" placeholder="तुमचा अनुभव / उपलब्ध वेळ"></textarea>
+              <button class="btn" type="submit">Join</button>
+              <div id="volunteerMsg" style="margin-top:8px;color:var(--muted);font-size:0.95rem"></div>
+            </form>
+          </div>
+
+          <!-- Contact Form + Details -->
+          <div>
+            <h3>Message / संपर्क फॉर्म</h3>
+            <form id="contactForm">
+              <label for="name">नाव</label>
+              <input id="name" name="name" required placeholder="तुमचं नाव">
+              <label for="email">ईमेल</label>
+              <input id="email" name="email" required placeholder="email@example.com" type="email">
+              <label for="message">संदेश</label>
+              <textarea id="message" name="message" required placeholder="तुमचा संदेश"></textarea>
+
+              <button class="btn" type="submit">Send Message</button>
+              <div id="contactMsg" style="margin-top:8px;color:var(--muted);font-size:0.95rem"></div>
+            </form>
+
+            <div style="margin-top:14px">
+              <div class="contact-details">
+                <div class="item"><strong>पत्ता:</strong>&nbsp;मु. सिध्देश्वर निवास, गणेश नगर, उदगीर, जि. लातूर</div>
+                <div class="item"><strong>फोन:</strong>&nbsp;9923077771</div>
+                <div class="item"><strong>ईमेल:</strong>&nbsp;<a href="mailto:info@example.com">info@example.com</a></div>
+              </div>
+
+              <!-- Google Map embed (replace src with your place if needed) -->
+              <div style="margin-top:10px;border-radius:12px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,0.08)">
+                <iframe
+                  src="https://www.google.com/maps?q=Udgir,+Latur,+Maharashtra&output=embed"
+                  width="100%" height="220" frameborder="0" style="border:0" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div style="font-weight:700">© 2025 चंदन बसवराज पाटील (नागराळकर)</div>
+      <div style="color:rgba(255,255,255,0.75);margin-top:6px">सर्व हक्क राखीव</div>
+
+      <div class="socials" style="margin-top:12px">
+        <a href="#" title="Facebook" aria-label="Facebook" style="color:#fff;background:rgba(255,255,255,0.06);padding:8px 10px;border-radius:8px">Facebook</a>
+        <a href="#" title="Instagram" aria-label="Instagram" style="color:#fff;background:rgba(255,255,255,0.06);padding:8px 10px;border-radius:8px">Instagram</a>
+        <a href="#" title="YouTube" aria-label="YouTube" style="color:#fff;background:rgba(255,255,255,0.06);padding:8px 10px;border-radius:8px">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS (Slideshow + forms) -->
+  <script>
+    /* ---------- Simple Slideshow ---------- */
+    (function(){
+      const slidesEl = document.getElementById('slides');
+      const slides = slidesEl.children;
+      const dotsEl = document.getElementById('dots');
+      const total = slides.length;
+      let idx = 0, autoplay = true, timer = null;
+      // create dots
+      for(let i=0;i<total;i++){
+        const d = document.createElement('div');
+        d.className = 'dot' + (i===0? ' active':'');
+        d.dataset.i = i;
+        d.addEventListener('click', ()=> goTo(parseInt(d.dataset.i)));
+        dotsEl.appendChild(d);
+      }
+      function update(){
+        slidesEl.style.transform = 'translateX(' + (-idx*100) + '%)';
+        Array.from(dotsEl.children).forEach((dot,i)=> dot.classList.toggle('active', i===idx));
+      }
+      function next(){ idx = (idx+1)%total; update(); }
+      function prev(){ idx = (idx-1+total)%total; update(); }
+      function goTo(n){ idx = n%total; if(idx<0) idx = total-1; update(); }
+      document.getElementById('nextBtn').addEventListener('click', ()=>{ next(); resetTimer(); });
+      document.getElementById('prevBtn').addEventListener('click', ()=>{ prev(); resetTimer(); });
+
+      const slideshow = document.getElementById('slideshow');
+      slideshow.addEventListener('mouseenter', ()=> autoplay = false);
+      slideshow.addEventListener('mouseleave', ()=> autoplay = true);
+
+      function startTimer(){
+        timer = setInterval(()=> { if(autoplay) next(); }, 3500);
+      }
+      function resetTimer(){ clearInterval(timer); startTimer(); }
+      startTimer();
+      // improve: pause when tab inactive
+      document.addEventListener('visibilitychange', ()=> { if(document.hidden) clearInterval(timer); else startTimer(); });
+    })();
+
+    /* ---------- Forms (client-side only) ---------- */
+    document.getElementById('volunteerForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('vname').value.trim();
+      const phone = document.getElementById('vphone').value.trim();
+      const msgEl = document.getElementById('volunteerMsg');
+      if(!name || !phone){ msgEl.textContent = 'कृपया नाव व फोन नोंदवा.'; return; }
+      // NOTE: ह्या फॉर्मसाठी backend नाही. पुढे आपण API जोडू शकतो.
+      msgEl.style.color = 'green';
+      msgEl.textContent = 'आपला अर्ज स्वीकारला. लवकरच संपर्क केला जाईल.';
+      this.reset();
+    });
+
+    
